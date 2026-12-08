@@ -1,4 +1,4 @@
-const CACHE_NAME = 'receitas-cardapios-v1';
+const CACHE_NAME = 'receitas-cardapios-v3';
 const CORE_ASSETS = [
   './',
   './index.html',

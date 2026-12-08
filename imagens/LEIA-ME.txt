@@ -36,3 +36,20 @@ Lista de arquivos esperados:
 
 Assim que você colocar essas fotos nesta pasta, é só publicar de novo
 no Vercel (ou arrastar a pasta inteira de novo) que elas aparecem.
+
+Novas receitas do TikTok (adicionadas em dezembro/2026):
+- rondelli-calabresa-acebolada.jpg
+- batata-sanfona.jpg
+- bolo-macaxeira.jpg
+- tirinhas-carne-creme-queijo.jpg
+- costela-sem-agua.jpg
+- carne-panela-3-truques.jpg
+- rondelli-massa-pastel.jpg
+- bolo-banana-castanha.jpg
+- arroz-cremoso-file-peito.jpg
+- arroz-linguica-coalho.jpg
+- macarronada-cremosa.jpg
+- bolinho-tapioca-parmesao.jpg
+- tilapia-molho-limao.jpg
+- pizza-massa-pastel.jpg
+- banana-bread-chocolate.jpg
